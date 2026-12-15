@@ -1,10 +1,513 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ynforma - mods, forks and custom tools</title><meta name="description" content="Ynforma makes mods, forks and custom tools, plus game design, writing, art, UX design and music."><link rel="stylesheet" href="style.css"></head><body><header><nav><a class="brand" href="index.html">Ynforma</a><a href="projects.html">Projects</a><a href="services.html">Services</a><a href="support.html">Support</a><a href="about.html">About</a><a href="policies.html">Policies</a><a href="contact.html">Contact</a></nav></header><main>
-<h1>Ynforma</h1><p>Ynforma makes mods, forks and custom tools for the software and games you already use. It also takes on game design, game writing, concept art, UX design and music for projects that need them.</p><p><a class="btn" href="projects.html">See the projects</a> &nbsp; <a href="contact.html">Start a project</a></p>
-<h2>What we do</h2>
-<div class="card"><h3>Mods and custom forks</h3><p>Customizing existing open source software and games: interface changes, new features and quality-of-life improvements, packaged so they are easy to install.</p></div>
-<div class="card"><h3>Game design and writing</h3><p>Mechanics, systems and prototypes, plus stories, characters, worldbuilding, quests and dialogue.</p></div>
-<div class="card"><h3>Art, UX and music</h3><p>Concept art, interface and UX design, and original soundtrack composition.</p></div>
-<div class="card"><h3>Consulting</h3><p>Creative and design advice for your project or team.</p></div>
-<p><a href="services.html">Details on every service</a></p>
-<h2>Open source work</h2><p>My mods and forks are public on GitHub, so you can read the code and try the releases. <a href="projects.html">See the projects</a>, or <a href="support.html">sponsor the work</a>.</p>
-</main><footer>&copy; 2026 Ynforma. Creative design studio and open source tools by ynformal (GitHub: <a href="https://github.com/dmitryalexander">dmitryalexander</a>).</footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ynforma — Illustrated AI E-Books</title>
+  <meta name="description" content="Download free dark-mode illustrated PDF e-books crafted with AI: Light, Shadow & Solitude (15 Painters Across Time) and The Listening Room (20 Composers, Heard Up Close).">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ynforma — Illustrated AI E-Books">
+  <meta property="og:description" content="Museum-grade dark-mode monographs on painting and classical music. Free high-resolution PDF editions.">
+  <meta property="og:url" content="https://ynforma.art/">
+  <meta property="og:image" content="https://ynforma.art/assets/images/hero-salon.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#">
+        <img class="brand-mark" src="assets/favicon.svg" alt="" width="24" height="24">
+        <span>Ynforma</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#light-shadow-solitude">Editions</a>
+        <a href="#look-inside">Look Inside</a>
+        <a href="#about">About</a>
+        <a href="https://github.com/dmitryalexander/ynforma-site" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-content">
+          <p class="kicker">Ynforma Press &nbsp;·&nbsp; Open Access PDF Editions</p>
+          <h1 class="hero-title">Editions for the <em>Quiet Hours</em></h1>
+          <p class="hero-lead">
+            Two AI-crafted, dark-mode illustrated monographs designed for late-night reading on tablet and screen—pairing art history and classical listening with museum-grade typography.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#light-shadow-solitude">Explore the Editions</a>
+            <a class="btn btn-secondary" href="#look-inside">Look Inside</a>
+          </div>
+          <div class="hero-index">
+            <a class="hero-jump" href="#light-shadow-solitude">
+              <span class="hero-jump-vol">Volume I &nbsp;·&nbsp; Painting</span>
+              <span class="hero-jump-title">Light, Shadow &amp; Solitude</span>
+              <span class="hero-jump-meta">176 pages &nbsp;·&nbsp; 120 plates &nbsp;·&nbsp; 116.8 MB</span>
+            </a>
+            <a class="hero-jump" href="#the-listening-room">
+              <span class="hero-jump-vol">Volume II &nbsp;·&nbsp; Music</span>
+              <span class="hero-jump-title">The Listening Room</span>
+              <span class="hero-jump-meta">111 pages &nbsp;·&nbsp; 222 recordings &nbsp;·&nbsp; 13.1 MB</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Volume I: Light, Shadow & Solitude -->
+    <section id="light-shadow-solitude" class="edition-section">
+      <div class="container">
+        <div class="edition-grid reveal">
+          <div class="edition-visual">
+            <button
+              class="book-frame"
+              type="button"
+              data-lightbox-src="assets/images/lss-cover.jpg"
+              data-lightbox-scope="lss"
+              data-book="lss"
+              data-lightbox-title="Light, Shadow &amp; Solitude — Cover"
+              data-lightbox-sub="Fifteen Painters Across Time · The Illustrated Edition"
+              aria-label="Preview cover of Light, Shadow & Solitude">
+              <img src="assets/images/lss-cover.jpg" alt="Cover of Light, Shadow & Solitude — Fifteen Painters Across Time" width="825" height="1100">
+              <span class="book-frame-badge">Preview Edition</span>
+            </button>
+            <div class="thumb-strip" aria-label="Sample pages from Light, Shadow & Solitude">
+              <button class="thumb-btn" type="button" data-lightbox-src="assets/images/lss-p02-overture.jpg" data-lightbox-scope="lss" data-book="lss" data-lightbox-title="Overture — The light in the boat" data-lightbox-sub="Page 002 · Opening essay &amp; navigation guide">
+                <img src="assets/images/lss-p02-overture.jpg" alt="Overture page preview" loading="lazy">
+              </button>
+              <button class="thumb-btn" type="button" data-lightbox-src="assets/images/lss-p04-timeline.jpg" data-lightbox-scope="lss" data-book="lss" data-lightbox-title="Overlapping lives — Chronology" data-lightbox-sub="Page 004 · Fifteen painters across 1775–1946">
+                <img src="assets/images/lss-p04-timeline.jpg" alt="Timeline page preview" loading="lazy">
+              </button>
+              <button class="thumb-btn" type="button" data-lightbox-src="assets/images/lss-p07-turner.jpg" data-lightbox-scope="lss" data-book="lss" data-lightbox-title="J. M. W. Turner — The Fighting Temeraire" data-lightbox-sub="Page 007 · Plate 004 with curated gallery note">
+                <img src="assets/images/lss-p07-turner.jpg" alt="Turner plate preview" loading="lazy">
+              </button>
+              <button class="thumb-btn" type="button" data-lightbox-src="assets/images/lss-p42-room3.jpg" data-lightbox-scope="lss" data-book="lss" data-lightbox-title="Room III — Chasing Fleeting Light" data-lightbox-sub="Page 042 · Monet, Renoir, Cassatt, Krøyer &amp; Grimshaw">
+                <img src="assets/images/lss-p42-room3.jpg" alt="Room III opener preview" loading="lazy">
+              </button>
+            </div>
+          </div>
+
+          <div class="edition-copy">
+            <p class="kicker">Volume I &nbsp;·&nbsp; Illustrated Art Monograph</p>
+            <h2 class="edition-title">Light, Shadow <em>&amp; Solitude</em></h2>
+            <p class="edition-subtitle">Fifteen Painters Across Time — The Illustrated Edition</p>
+            <p class="edition-desc">
+              Arranged like a quiet museum visited late at night—room by room, following a mood. Fifteen nineteenth- and early-twentieth-century painters meet across four thematic galleries, paired with 120 high-resolution plates, biographical essays, an overlapping chronology, and a complete illustrated appendix.
+            </p>
+
+            <div class="spec-grid">
+              <div class="spec-item">
+                <span class="spec-label">Length</span>
+                <span class="spec-value">176 Pages</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Painters</span>
+                <span class="spec-value">15 Artists</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Plates</span>
+                <span class="spec-value">120 Works</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Format</span>
+                <span class="spec-value">116.8 MB PDF</span>
+              </div>
+            </div>
+
+            <ul class="chapter-list">
+              <li class="chapter-item">
+                <span class="chapter-num">I</span>
+                <div>
+                  <span class="chapter-name">The Sublime &amp; the Untamed</span>
+                  <span class="chapter-detail">J. M. W. Turner · Ivan Aivazovsky · Albert Bierstadt</span>
+                </div>
+              </li>
+              <li class="chapter-item">
+                <span class="chapter-num">II</span>
+                <div>
+                  <span class="chapter-name">Quiet Earth &amp; Solitude</span>
+                  <span class="chapter-detail">Paul Gabriel · Heinrich Böhmer · Peder Mønsted · Isaac Levitan</span>
+                </div>
+              </li>
+              <li class="chapter-item">
+                <span class="chapter-num">III</span>
+                <div>
+                  <span class="chapter-name">Chasing Fleeting Light</span>
+                  <span class="chapter-detail">Claude Monet · Auguste Renoir · Mary Cassatt · P. S. Krøyer · John Atkinson Grimshaw</span>
+                </div>
+              </li>
+              <li class="chapter-item">
+                <span class="chapter-num">IV</span>
+                <div>
+                  <span class="chapter-name">The Human Presence</span>
+                  <span class="chapter-detail">W.-A. Bouguereau · Ilya Repin · Robert Henri</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="edition-actions">
+              <a
+                class="btn btn-primary"
+                href="https://github.com/dmitryalexander/ynforma-site/releases/download/ebooks-v1/Light_Shadow_and_Solitude_Illustrated.pdf"
+                download="Light_Shadow_and_Solitude_Illustrated.pdf">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/>
+                </svg>
+                <span>Download PDF</span>
+                <span class="btn-meta">116.8 MB</span>
+              </a>
+              <button
+                class="btn btn-secondary"
+                type="button"
+                data-lightbox-src="assets/images/lss-p02-overture.jpg"
+                data-lightbox-scope="lss"
+                data-book="lss"
+                data-lightbox-title="Overture — The light in the boat"
+                data-lightbox-sub="Page 002 · Opening essay &amp; navigation guide">
+                Look Inside
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Volume II: The Listening Room -->
+    <section id="the-listening-room" class="edition-section edition-section--alt">
+      <div class="container">
+        <div class="edition-grid edition-grid--reversed reveal">
+          <div class="edition-visual">
+            <button
+              class="book-frame"
+              type="button"
+              data-lightbox-src="assets/images/tlr-cover.jpg"
+              data-lightbox-scope="tlr"
+              data-book="tlr"
+              data-lightbox-title="The Listening Room — Cover"
+              data-lightbox-sub="Twenty composers, heard up close"
+              aria-label="Preview cover of The Listening Room">
+              <img src="assets/images/tlr-cover.jpg" alt="Cover of The Listening Room — Twenty composers, heard up close" width="825" height="1100">
+              <span class="book-frame-badge">Preview Edition</span>
+            </button>
+            <div class="thumb-strip" aria-label="Sample pages from The Listening Room">
+              <button class="thumb-btn" type="button" data-lightbox-src="assets/images/tlr-p03-contents.jpg" data-lightbox-scope="tlr" data-book="tlr" data-lightbox-title="Contents — Five Chapters &amp; Rondo" data-lightbox-sub="Page 03 · Twenty composers across five listening rooms">
+                <img src="assets/images/tlr-p03-contents.jpg" alt="Contents page preview" loading="lazy">
+              </button>
+              <button class="thumb-btn" type="button" data-lightbox-src="assets/images/tlr-p06-chopin.jpg" data-lightbox-scope="tlr" data-book="tlr" data-lightbox-title="Frédéric Chopin — Portrait" data-lightbox-sub="Page 06 · Chapter I: The singing piano">
+                <img src="assets/images/tlr-p06-chopin.jpg" alt="Chopin portrait preview" loading="lazy">
+              </button>
+              <button class="thumb-btn" type="button" data-lightbox-src="assets/images/tlr-p07-nocturne.jpg" data-lightbox-scope="tlr" data-book="tlr" data-lightbox-title="Nocturne in E-flat major — Listening Guide" data-lightbox-sub="Page 07 · Tappable YouTube link &amp; scannable QR code">
+                <img src="assets/images/tlr-p07-nocturne.jpg" alt="Nocturne listening guide preview" loading="lazy">
+              </button>
+              <button class="thumb-btn" type="button" data-lightbox-src="assets/images/tlr-p110-gate.jpg" data-lightbox-scope="tlr" data-book="tlr" data-lightbox-title="Through the gate — Final Rondo Return" data-lightbox-sub="Page 110 · Mussorgsky’s Pictures at an Exhibition">
+                <img src="assets/images/tlr-p110-gate.jpg" alt="Through the gate preview" loading="lazy">
+              </button>
+            </div>
+          </div>
+
+          <div class="edition-copy">
+            <p class="kicker">Volume II &nbsp;·&nbsp; Illustrated Listening Guide</p>
+            <h2 class="edition-title">The <em>Listening</em> Room</h2>
+            <p class="edition-subtitle">Twenty composers, heard up close</p>
+            <p class="edition-desc">
+              Twenty places to stop and listen closely. Built for tablet and phone with clickable YouTube links and scannable QR codes on every piece, guiding your ear through a single phrase at a time—followed by an interactive Portrait Gallery and a 200-work Rondo catalogue.
+            </p>
+
+            <div class="spec-grid">
+              <div class="spec-item">
+                <span class="spec-label">Length</span>
+                <span class="spec-value">111 Pages</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Composers</span>
+                <span class="spec-value">20 Portraits</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Recordings</span>
+                <span class="spec-value">222 QR Links</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Format</span>
+                <span class="spec-value">13.1 MB PDF</span>
+              </div>
+            </div>
+
+            <ul class="chapter-list">
+              <li class="chapter-item">
+                <span class="chapter-num">I</span>
+                <div>
+                  <span class="chapter-name">The singing piano</span>
+                  <span class="chapter-detail">Chopin · Schumann · Liszt · Rachmaninoff</span>
+                </div>
+              </li>
+              <li class="chapter-item">
+                <span class="chapter-num">II</span>
+                <div>
+                  <span class="chapter-name">In changing light</span>
+                  <span class="chapter-detail">Debussy · Ravel · Fauré · Delius</span>
+                </div>
+              </li>
+              <li class="chapter-item">
+                <span class="chapter-num">III</span>
+                <div>
+                  <span class="chapter-name">The pull of home</span>
+                  <span class="chapter-detail">Grieg · Dvořák · Sibelius · Vaughan Williams</span>
+                </div>
+              </li>
+              <li class="chapter-item">
+                <span class="chapter-num">IV–V</span>
+                <div>
+                  <span class="chapter-name">Storytelling &amp; Time suspended</span>
+                  <span class="chapter-detail">Mussorgsky · Rimsky-Korsakov · Tchaikovsky · Holst · Elgar · Mahler · Satie · Pärt</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="edition-actions">
+              <a
+                class="btn btn-primary"
+                href="https://github.com/dmitryalexander/ynforma-site/releases/download/ebooks-v1/The-Listening-Room.pdf"
+                download="The-Listening-Room.pdf">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/>
+                </svg>
+                <span>Download PDF</span>
+                <span class="btn-meta">13.1 MB</span>
+              </a>
+              <button
+                class="btn btn-secondary"
+                type="button"
+                data-lightbox-src="assets/images/tlr-p03-contents.jpg"
+                data-lightbox-scope="tlr"
+                data-book="tlr"
+                data-lightbox-title="Contents — Five Chapters &amp; Rondo"
+                data-lightbox-sub="Page 03 · Twenty composers across five listening rooms">
+                Look Inside
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exhibition Gallery / Look Inside -->
+    <section id="look-inside" class="gallery-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="kicker">Inside the Pages</p>
+            <h2 class="section-title">Selected Plates &amp; Spreads</h2>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter preview pages by book">
+            <button class="filter-tab is-active" type="button" role="tab" aria-selected="true" data-filter="all">All Pages</button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="lss">Light, Shadow &amp; Solitude</button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="tlr">The Listening Room</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid reveal">
+          <button class="gallery-card" type="button" data-book="lss" data-lightbox-scope="all" data-lightbox-src="assets/images/lss-p02-overture.jpg" data-lightbox-title="Overture — The light in the boat" data-lightbox-sub="Light, Shadow &amp; Solitude · Page 002">
+            <div class="gallery-media"><img src="assets/images/lss-p02-overture.jpg" alt="Overture page" loading="lazy"></div>
+            <div class="gallery-meta">
+              <span class="gallery-vol">Vol. I &nbsp;·&nbsp; Overture</span>
+              <span class="gallery-caption">The light in the boat</span>
+              <span class="gallery-page">Page 002</span>
+            </div>
+          </button>
+
+          <button class="gallery-card" type="button" data-book="tlr" data-lightbox-scope="all" data-lightbox-src="assets/images/tlr-p04-piano.jpg" data-lightbox-title="Chapter I — The singing piano" data-lightbox-sub="The Listening Room · Page 04">
+            <div class="gallery-media"><img src="assets/images/tlr-p04-piano.jpg" alt="Chapter I The singing piano" loading="lazy"></div>
+            <div class="gallery-meta">
+              <span class="gallery-vol">Vol. II &nbsp;·&nbsp; Chapter I</span>
+              <span class="gallery-caption">The singing piano</span>
+              <span class="gallery-page">Page 04</span>
+            </div>
+          </button>
+
+          <button class="gallery-card" type="button" data-book="lss" data-lightbox-scope="all" data-lightbox-src="assets/images/lss-p04-timeline.jpg" data-lightbox-title="Overlapping lives — Chronology" data-lightbox-sub="Light, Shadow &amp; Solitude · Page 004">
+            <div class="gallery-media"><img src="assets/images/lss-p04-timeline.jpg" alt="Overlapping lives timeline" loading="lazy"></div>
+            <div class="gallery-meta">
+              <span class="gallery-vol">Vol. I &nbsp;·&nbsp; Chronology</span>
+              <span class="gallery-caption">Overlapping lives</span>
+              <span class="gallery-page">Page 004</span>
+            </div>
+          </button>
+
+          <button class="gallery-card" type="button" data-book="tlr" data-lightbox-scope="all" data-lightbox-src="assets/images/tlr-p06-chopin.jpg" data-lightbox-title="Frédéric Chopin — Portrait" data-lightbox-sub="The Listening Room · Page 06">
+            <div class="gallery-media"><img src="assets/images/tlr-p06-chopin.jpg" alt="Chopin portrait page" loading="lazy"></div>
+            <div class="gallery-meta">
+              <span class="gallery-vol">Vol. II &nbsp;·&nbsp; Portrait</span>
+              <span class="gallery-caption">Frédéric Chopin</span>
+              <span class="gallery-page">Page 06</span>
+            </div>
+          </button>
+
+          <button class="gallery-card" type="button" data-book="lss" data-lightbox-scope="all" data-lightbox-src="assets/images/lss-p05-room1.jpg" data-lightbox-title="Room I — The Sublime &amp; the Untamed" data-lightbox-sub="Light, Shadow &amp; Solitude · Page 005">
+            <div class="gallery-media"><img src="assets/images/lss-p05-room1.jpg" alt="Room I opener" loading="lazy"></div>
+            <div class="gallery-meta">
+              <span class="gallery-vol">Vol. I &nbsp;·&nbsp; Room I</span>
+              <span class="gallery-caption">The Sublime &amp; the Untamed</span>
+              <span class="gallery-page">Page 005</span>
+            </div>
+          </button>
+
+          <button class="gallery-card" type="button" data-book="tlr" data-lightbox-scope="all" data-lightbox-src="assets/images/tlr-p07-nocturne.jpg" data-lightbox-title="Nocturne in E-flat major — Listening Guide" data-lightbox-sub="The Listening Room · Page 07">
+            <div class="gallery-media"><img src="assets/images/tlr-p07-nocturne.jpg" alt="Nocturne listening page" loading="lazy"></div>
+            <div class="gallery-meta">
+              <span class="gallery-vol">Vol. II &nbsp;·&nbsp; Listen 01</span>
+              <span class="gallery-caption">Nocturne in E-flat major</span>
+              <span class="gallery-page">Page 07</span>
+            </div>
+          </button>
+
+          <button class="gallery-card" type="button" data-book="lss" data-lightbox-scope="all" data-lightbox-src="assets/images/lss-p07-turner.jpg" data-lightbox-title="J. M. W. Turner — The Fighting Temeraire" data-lightbox-sub="Light, Shadow &amp; Solitude · Page 007">
+            <div class="gallery-media"><img src="assets/images/lss-p07-turner.jpg" alt="The Fighting Temeraire plate" loading="lazy"></div>
+            <div class="gallery-meta">
+              <span class="gallery-vol">Vol. I &nbsp;·&nbsp; Plate 004</span>
+              <span class="gallery-caption">The Fighting Temeraire</span>
+              <span class="gallery-page">Page 007</span>
+            </div>
+          </button>
+
+          <button class="gallery-card" type="button" data-book="tlr" data-lightbox-scope="all" data-lightbox-src="assets/images/tlr-p58-gallery.jpg" data-lightbox-title="Portrait gallery — Twenty Composers" data-lightbox-sub="The Listening Room · Page 58">
+            <div class="gallery-media"><img src="assets/images/tlr-p58-gallery.jpg" alt="Composer portrait gallery" loading="lazy"></div>
+            <div class="gallery-meta">
+              <span class="gallery-vol">Vol. II &nbsp;·&nbsp; Index</span>
+              <span class="gallery-caption">Portrait gallery</span>
+              <span class="gallery-page">Page 58</span>
+            </div>
+          </button>
+
+          <button class="gallery-card" type="button" data-book="lss" data-lightbox-scope="all" data-lightbox-src="assets/images/lss-p12-aivazovsky.jpg" data-lightbox-title="Ivan Aivazovsky — The Ninth Wave" data-lightbox-sub="Light, Shadow &amp; Solitude · Page 012">
+            <div class="gallery-media"><img src="assets/images/lss-p12-aivazovsky.jpg" alt="The Ninth Wave plate" loading="lazy"></div>
+            <div class="gallery-meta">
+              <span class="gallery-vol">Vol. I &nbsp;·&nbsp; Plate 012</span>
+              <span class="gallery-caption">The Ninth Wave</span>
+              <span class="gallery-page">Page 012</span>
+            </div>
+          </button>
+
+          <button class="gallery-card" type="button" data-book="tlr" data-lightbox-scope="all" data-lightbox-src="assets/images/tlr-p03-contents.jpg" data-lightbox-title="Contents — Five Chapters &amp; Rondo" data-lightbox-sub="The Listening Room · Page 03">
+            <div class="gallery-media"><img src="assets/images/tlr-p03-contents.jpg" alt="The Listening Room contents" loading="lazy"></div>
+            <div class="gallery-meta">
+              <span class="gallery-vol">Vol. II &nbsp;·&nbsp; Contents</span>
+              <span class="gallery-caption">Five rooms of listening</span>
+              <span class="gallery-page">Page 03</span>
+            </div>
+          </button>
+
+          <button class="gallery-card" type="button" data-book="lss" data-lightbox-scope="all" data-lightbox-src="assets/images/lss-p42-room3.jpg" data-lightbox-title="Room III — Chasing Fleeting Light" data-lightbox-sub="Light, Shadow &amp; Solitude · Page 042">
+            <div class="gallery-media"><img src="assets/images/lss-p42-room3.jpg" alt="Room III Chasing Fleeting Light" loading="lazy"></div>
+            <div class="gallery-meta">
+              <span class="gallery-vol">Vol. I &nbsp;·&nbsp; Room III</span>
+              <span class="gallery-caption">Chasing Fleeting Light</span>
+              <span class="gallery-page">Page 042</span>
+            </div>
+          </button>
+
+          <button class="gallery-card" type="button" data-book="tlr" data-lightbox-scope="all" data-lightbox-src="assets/images/tlr-p110-gate.jpg" data-lightbox-title="Through the gate — Final Rondo Return" data-lightbox-sub="The Listening Room · Page 110">
+            <div class="gallery-media"><img src="assets/images/tlr-p110-gate.jpg" alt="Through the gate Rondo return" loading="lazy"></div>
+            <div class="gallery-meta">
+              <span class="gallery-vol">Vol. II &nbsp;·&nbsp; Rondo Finale</span>
+              <span class="gallery-caption">Through the gate</span>
+              <span class="gallery-page">Page 110</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Colophon / About -->
+    <section id="about" class="colophon-section">
+      <div class="container">
+        <div class="colophon-grid reveal">
+          <div>
+            <p class="kicker">Colophon</p>
+            <h2 class="section-title">Crafted for Screen, Built in the Dark</h2>
+            <p class="edition-desc" style="margin-top: 18px;">
+              Both volumes were conceived, written, and typeset with AI-assisted editorial workflows—combining ReportLab vector typography, custom dark-mode color calibration, hyperlinked navigation, and scannable listening links. Download either PDF freely for tablet, desktop, or e-reader.
+            </p>
+            <dl class="colophon-list">
+              <div>
+                <dt>Typography</dt>
+                <dd>Cormorant Garamond &amp; Source Serif 4</dd>
+              </div>
+              <div>
+                <dt>Reading Mode</dt>
+                <dd>Obsidian OLED Dark Canvas</dd>
+              </div>
+              <div>
+                <dt>Interactivity</dt>
+                <dd>Internal Bookmarks, Source Links &amp; QR Codes</dd>
+              </div>
+              <div>
+                <dt>Distribution</dt>
+                <dd>Free Direct PDF via GitHub Releases</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="colophon-media">
+            <img src="assets/images/colophon-detail.jpg" alt="Dark clothbound art monograph with antique brass ribbon bookmark" width="1600" height="900" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Ynforma &nbsp;·&nbsp; Illustrated AI E-Books by ynformal</div>
+      <div class="footer-links">
+        <a href="https://github.com/dmitryalexander/ynforma-site/releases/tag/ebooks-v1" target="_blank" rel="noopener">Releases</a>
+        <a href="https://github.com/dmitryalexander" target="_blank" rel="noopener">GitHub</a>
+        <a href="projects.html">Studio Projects</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Dark-Room Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-dialog">
+      <div class="lightbox-topbar">
+        <span id="lightbox-counter" class="lightbox-counter"></span>
+        <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+      </div>
+      <div class="lightbox-stage">
+        <button id="lightbox-prev" class="lightbox-nav lightbox-prev" type="button" aria-label="Previous page">&#8249;</button>
+        <img id="lightbox-img" class="lightbox-img" src="" alt="">
+        <button id="lightbox-next" class="lightbox-nav lightbox-next" type="button" aria-label="Next page">&#8250;</button>
+      </div>
+      <div class="lightbox-footer">
+        <div>
+          <h3 id="lightbox-title" class="lightbox-title"></h3>
+          <p id="lightbox-sub" class="lightbox-sub"></p>
+        </div>
+        <a id="lightbox-download" class="btn btn-primary" href="#" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/>
+          </svg>
+          <span>Download PDF</span>
+          <span class="btn-meta"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/site.js" defer></script>
+</body>
+</html>
