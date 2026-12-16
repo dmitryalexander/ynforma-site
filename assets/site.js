@@ -5,12 +5,44 @@
     lss: {
       name: 'Light, Shadow & Solitude',
       pdfUrl: 'https://github.com/dmitryalexander/ynforma-site/releases/download/ebooks-v1/Light_Shadow_and_Solitude_Illustrated.pdf',
+      label: 'Download PDF',
       size: '116.8 MB PDF'
     },
     tlr: {
       name: 'The Listening Room',
       pdfUrl: 'https://github.com/dmitryalexander/ynforma-site/releases/download/ebooks-v1/The-Listening-Room.pdf',
+      label: 'Download PDF',
       size: '13.1 MB PDF'
+    },
+    df1: {
+      name: 'Double Feature I · Voices in the Rain',
+      pdfUrl: 'https://github.com/dmitryalexander/ynforma-site/releases/download/double-feature-v1/Voices.in.the.Rain.-.Double.Feature.I.-.Apple.Books.epub',
+      label: 'Download EPUB',
+      size: '185.7 MB EPUB'
+    },
+    df2: {
+      name: 'Double Feature II · The Man with No Name',
+      pdfUrl: 'https://github.com/dmitryalexander/ynforma-site/releases/download/double-feature-v1/The.Man.with.No.Name.-.Double.Feature.II.-.Apple.Books.epub',
+      label: 'Download EPUB',
+      size: '207.1 MB EPUB'
+    },
+    df3: {
+      name: 'Double Feature III · For Whom the Bell Tolls',
+      pdfUrl: 'https://github.com/dmitryalexander/ynforma-site/releases/download/double-feature-v1/For.Whom.the.Bell.Tolls.-.Double.Feature.III.-.Apple.Books.epub',
+      label: 'Download EPUB',
+      size: '334.9 MB EPUB'
+    },
+    df4: {
+      name: 'Double Feature IV · Beyond the Boundary',
+      pdfUrl: 'https://github.com/dmitryalexander/ynforma-site/releases/download/double-feature-v1/Beyond.the.Boundary.-.Double.Feature.IV.-.Apple.Books.epub',
+      label: 'Download EPUB',
+      size: '362.3 MB EPUB'
+    },
+    df5: {
+      name: 'Double Feature V · Heart of Darkness',
+      pdfUrl: 'https://github.com/dmitryalexander/ynforma-site/releases/download/double-feature-v1/Heart.of.Darkness.-.Double.Feature.V.-.Apple.Books.epub',
+      label: 'Download EPUB',
+      size: '336.1 MB EPUB'
     }
   };
 
@@ -48,7 +80,7 @@
   let activeIndex = 0;
   let lastFocused = null;
 
-  function collectSlides(bookFilter) {
+  function collectSlides(scopeFilter) {
     const allTriggers = Array.from(document.querySelectorAll('[data-lightbox-src]'));
     const seen = new Set();
     const list = [];
@@ -56,12 +88,15 @@
     allTriggers.forEach((el) => {
       const src = el.dataset.lightboxSrc;
       const book = el.dataset.book;
-      if (bookFilter && bookFilter !== 'all' && book !== bookFilter) return;
+      const volume = el.dataset.volume || book;
+      if (scopeFilter && scopeFilter !== 'all') {
+        if (volume !== scopeFilter && book !== scopeFilter) return;
+      }
       if (seen.has(src)) return;
       seen.add(src);
       list.push({
         src,
-        book,
+        volume,
         title: el.dataset.lightboxTitle || '',
         sub: el.dataset.lightboxSub || ''
       });
@@ -72,7 +107,7 @@
   function renderSlide() {
     if (!activeSlides.length) return;
     const item = activeSlides[activeIndex];
-    const bookMeta = BOOKS[item.book] || BOOKS.lss;
+    const bookMeta = BOOKS[item.volume] || BOOKS.lss;
 
     lbImg.src = item.src;
     lbImg.alt = item.title;
@@ -80,12 +115,14 @@
     lbTitle.textContent = item.title;
     lbSub.textContent = item.sub;
     lbDownload.href = bookMeta.pdfUrl;
+    const labelSpan = lbDownload.querySelector('.btn-label');
+    if (labelSpan) labelSpan.textContent = bookMeta.label;
     lbDownload.querySelector('.btn-meta').textContent = bookMeta.size;
   }
 
   function openLightbox(trigger) {
     const targetSrc = trigger.dataset.lightboxSrc;
-    const scope = trigger.dataset.lightboxScope || trigger.dataset.book || 'all';
+    const scope = trigger.dataset.lightboxScope || trigger.dataset.volume || trigger.dataset.book || 'all';
     activeSlides = collectSlides(scope);
     activeIndex = Math.max(0, activeSlides.findIndex((s) => s.src === targetSrc));
     lastFocused = document.activeElement;

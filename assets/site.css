@@ -230,9 +230,9 @@ button {
 
 .hero-index {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 14px;
-  max-width: 560px;
+  max-width: 780px;
 }
 
 .hero-jump {
@@ -559,6 +559,123 @@ button {
   display: flex;
   flex-wrap: wrap;
   gap: 14px;
+  align-items: center;
+}
+
+/* ── Double Feature Cinema Series ───────────────────────────────── */
+.df-section {
+  padding: clamp(72px, 9vw, 120px) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.df-intro {
+  margin: 14px 0 0;
+  color: var(--body);
+  max-width: 60ch;
+}
+
+.df-list {
+  display: grid;
+  gap: 24px;
+}
+
+.df-card {
+  display: grid;
+  grid-template-columns: minmax(210px, 250px) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 44px);
+  padding: clamp(22px, 3vw, 32px);
+  background: linear-gradient(180deg, rgba(16, 19, 20, 0.92) 0%, rgba(11, 13, 14, 0.96) 100%);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  align-items: center;
+  transition: border-color 0.3s var(--ease), transform 0.35s var(--ease);
+}
+
+.df-card:hover {
+  border-color: var(--gold-border);
+  transform: translateY(-2px);
+}
+
+.df-cover {
+  aspect-ratio: 3 / 4;
+}
+
+.df-body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.df-title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(30px, 3.2vw, 40px);
+  line-height: 1.06;
+  color: var(--ink);
+  margin: 0 0 18px;
+}
+
+.df-films {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.df-film {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.df-film-label {
+  font-family: var(--font-sans);
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.df-film-name {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 21px;
+  font-weight: 500;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+.df-film-meta {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.df-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 22px;
+}
+
+.df-meta strong {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.df-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
   align-items: center;
 }
 
@@ -953,6 +1070,26 @@ button {
   }
 }
 
+@media (max-width: 820px) {
+  .df-card {
+    grid-template-columns: 1fr;
+  }
+
+  .df-cover {
+    max-width: 280px;
+  }
+
+  .df-films {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero-index {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 680px) {
   .nav-links {
     gap: 16px;
@@ -965,10 +1102,6 @@ button {
   .hero {
     min-height: auto;
     padding: 72px 0 56px;
-  }
-
-  .hero-index {
-    grid-template-columns: 1fr;
   }
 
   .spec-grid {
